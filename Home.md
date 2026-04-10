@@ -20,12 +20,12 @@ servicesPage.setVisible(true);
 
 
 
-## Notes
+## ⚠️ Notes
 All services are performed by students and supervised by licensed instructors
 The system is designed for educational use in a controlled environment
 Ensure all legal disclaimers are reviewed before deployment
 
 
-## Contributors
+## 👥 Contributors
 Developer(s): Kayne Barbieri, Jayden Anokye, Sarah Dezan, Shamar Johnson
 Organization: Worcester Technical High School (Cosmetology Program)
