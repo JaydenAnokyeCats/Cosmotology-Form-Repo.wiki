@@ -29,7 +29,7 @@ Ensure all legal disclaimers are reviewed before deployment
 
 
 ## 👥 Contributors
-Developer(s): Kayne Barbieri, Sarah Dezan Jayden Anokye, Shamar Johnson
+Developer(s): Kayne Barbieri, Sarah Dezan, Jayden Anokye, Shamar Johnson
 
 ***
 Organization: Worcester Technical High School (Cosmetology Program)
